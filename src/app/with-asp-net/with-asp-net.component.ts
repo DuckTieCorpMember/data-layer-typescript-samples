@@ -5,6 +5,7 @@ import { createStore } from 'devextreme-aspnet-data-nojquery';
 
 @Component({
   selector: 'app-with-asp-net',
+  standalone: false,
   templateUrl: './with-asp-net.component.html',
   styleUrl: './with-asp-net.component.css'
 })
@@ -13,7 +14,7 @@ export class WithAspNetComponent {
   dataSource: any;
 
   constructor() {
-    this.url = 'https://js.devexpress.com/Demos/Mvc/api/DataGridWebApi';
+    this.url = 'https://js.devexpress.com/Demos/NetCore/api/DataGridWebApi';
 
     this.dataSource = createStore({
       key: 'OrderID',

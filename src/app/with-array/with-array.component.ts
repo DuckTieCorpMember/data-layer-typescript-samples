@@ -3,6 +3,7 @@ import { Customer, Service } from '../app.service';
 
 @Component({
   selector: 'app-with-array',
+  standalone: false,
   templateUrl: './with-array.component.html',
   styleUrl: './with-array.component.css',
   providers: [Service],

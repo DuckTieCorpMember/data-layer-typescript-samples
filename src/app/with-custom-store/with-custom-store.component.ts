@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
-import CustomStore from 'devextreme/data/custom_store';
+import { CustomStore } from 'devextreme-angular/common/data';
 import { Service } from '../app.service';
 
 @Component({
   selector: 'app-with-custom-store',
+  standalone: false,
   templateUrl: './with-custom-store.component.html',
   styleUrl: './with-custom-store.component.css',
   providers: [Service]

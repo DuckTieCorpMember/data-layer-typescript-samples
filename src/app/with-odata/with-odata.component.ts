@@ -1,8 +1,8 @@
 import { Component } from '@angular/core';
-import 'devextreme/data/odata/store';
 
 @Component({
   selector: 'app-with-odata',
+  standalone: false,
   templateUrl: './with-odata.component.html',
   styleUrl: './with-odata.component.css'
 })
