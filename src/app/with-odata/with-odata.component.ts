@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { ODataStore} from 'devextreme-angular/common/data';
+import { ODataStore } from 'devextreme-angular/common/data';
 
 @Component({
   selector: 'app-with-odata',
