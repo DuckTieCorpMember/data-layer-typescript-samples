@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { ODataStore} from 'devextreme-angular/common/data';
 
 @Component({
   selector: 'app-with-odata',
@@ -11,21 +12,19 @@ export class WithOdataComponent {
 
   constructor() {
     this.dataSource = {
-      store: {
-        type: 'odata',
-        url: 'https://js.devexpress.com/Demos/DevAV/odata/Products',
-        key: 'Product_ID',
-        version: 3,
-      },
+      store: new ODataStore({
+        url: 'https://services.odata.org/northwind/northwind.svc/Products',
+        key: 'ProductID',
+        version: 2,
+      }),
       select: [
-        'Product_ID',
-        'Product_Name',
-        'Product_Category',
-        'Product_Cost',
-        'Product_Sale_Price',
-        'Product_Consumer_Rating',
+        'ProductID',
+        'ProductName',
+        'CategoryID',
+        'UnitPrice',
+        'UnitsOnOrder',
       ],
-      filter: ['Product_Current_Inventory', '>', 0],
+      filter: ['UnitsInStock', '>', 0],
     };
   }
 }
